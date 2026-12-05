@@ -1,0 +1,1 @@
+const slackToken = "xoxb-123456789012-1234567890123-D0pUNVb3Fr4QvDXgjze7I7OS";

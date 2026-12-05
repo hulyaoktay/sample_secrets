@@ -1,0 +1,1 @@
+//registry.npmjs.org/:_authToken=npm_ACTt1dBxruThQBpZ4MSIj21ULZYQkrGZ80xq

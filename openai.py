@@ -1,0 +1,1 @@
+openai_api_key = "sk-8mHlvfxixbQQKEi5kd5SZilFQkJsWT8yQvHqrlxce00zJv0u"
