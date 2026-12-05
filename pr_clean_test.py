@@ -2,6 +2,6 @@
 # Clean code - No secrets
 
 def welcome():
-    return "Welcome to Gantek GitGuardian Demo - Version 2"
+    return "Welcome to Gantek GitGuardian Demo - Version 3"
 
 print(welcome())
